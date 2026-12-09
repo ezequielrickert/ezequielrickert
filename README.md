@@ -93,7 +93,6 @@ const ezequiel = {
   <img src="https://raw.githubusercontent.com/ezequielrickert/ezequielrickert/output/snake.svg" alt="A snake eating my contribution graph" width="100%" />
 </picture>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ezequielrickert&theme=tokyonight&hide_border=true" alt="GitHub streak" width="480" />
 
 </div>
 
